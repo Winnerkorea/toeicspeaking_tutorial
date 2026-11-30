@@ -1,5 +1,25 @@
 # TOEIC Speaking Part 4 연습 문제집
 
+파트 4는 제공된 자료를 보고 답하는 **8~10번**입니다. [ETS 공식 시험 구성](https://www.ets.org/toeic/about/speaking-writing.html)
+
+## 일정표를 답변으로 바꾸는 on, at, in
+
+| 정보 | 전치사 | 이 문제집의 예 |
+| --- | --- | --- |
+| 날짜·요일 | **on** | **on** November 16 / **on** Monday |
+| 특정 요일의 시간대 | **on** | **on** Wednesday afternoon |
+| 건물의 층 | **on** | **on** the fifth floor |
+| 정확한 시각 | **at** | **at** 10 a.m. / **at** 3 p.m. |
+| 행사장·건물 | **at** | **at** the HQ Building / **at** the Lotte Hotel |
+| 방·홀·도시 | **in** | **in** Meeting Room B / **in** the Grand Hall / **in** Seoul |
+| 월·연도·일반적인 시간대 | **in** | **in** November / **in** 2026 / **in** the afternoon |
+
+시작 시각만 말할 때는 *starts **at** 3 p.m.*, 시작과 종료를 함께 말할 때는 *runs **from** 3 **to** 3:45 p.m.*이라고 답합니다. *In the afternoon*은 일반적인 오후를, *on Wednesday afternoon*은 수요일 오후를 가리킵니다.
+
+아래 미팅 일정에서 **날짜 → 시작 시각 → 회의실 → 층** 순으로 말해 보세요.
+
+> The meeting starts **on Monday, November 16, at 10 a.m. in Meeting Room B on the fifth floor** of the HQ Building.
+
 ## 1. 미팅 - 주간 팀 미팅
 
 ### Weekly Sales Team Meeting Schedule
@@ -16,15 +36,15 @@
 
 **Note:** Please bring your sales report. Meeting materials will be shared via email.
 
-**Q7.** When and where will the meeting be held?
-**Q8.** The October Sales Results will be presented by Mr. Kevin Kim, won't it?
-**Q9.** Tell me about the meeting agenda after 10:15.
+**Q8.** When and where will the meeting be held?
+**Q9.** The October Sales Results will be presented by Mr. Kevin Kim, won't it?
+**Q10.** Tell me about the meeting agenda after 10:15.
 
 **모범 답안 확인**
 
-- **Q7:** It will be held in Meeting Room B, 5th floor, HQ Building, on Monday, November 16, 2026.
-- **Q8:** No, that's not correct. It will be presented by Ms. Emily Cho, the Sales Analyst, not Mr. Kevin Kim.
-- **Q9:** From 10:15 to 10:45, Ms. Emily Cho will report the October Sales Results. Then from 10:45 to 11:15, Mr. Kevin Kim will lead the New Client Strategy Discussion. Finally, from 11:15 to 11:30, there will be Q&A and action items.
+- **Q8:** It will be held **on Monday, November 16, 2026, in Meeting Room B on the fifth floor** of the HQ Building.
+- **Q9:** No, that's not correct. It will be presented by Ms. Emily Cho, the Sales Analyst, not Mr. Kevin Kim.
+- **Q10:** From 10:15 to 10:45, Ms. Emily Cho will report the October Sales Results. Then from 10:45 to 11:15, Mr. Kevin Kim will lead the New Client Strategy Discussion. Finally, from 11:15 to 11:30, there will be Q&A and action items.
 
 ---
 
@@ -46,15 +66,15 @@
 
 **Note:** All new employees must attend all sessions. Please bring a laptop and notebook.
 
-**Q7.** Who is the instructor for the Customer Service Skills course?
-**Q8.** The Product Knowledge Training is on Tuesday, November 17, isn't it?
-**Q9.** What courses are scheduled for November 18?
+**Q8.** Who is the instructor for the Customer Service Skills course?
+**Q9.** The Product Knowledge Training is on Tuesday, November 17, isn't it?
+**Q10.** What courses are scheduled for November 18?
 
 **모범 답안 확인**
 
-- **Q7:** Ms. Grace Lee will teach the Customer Service Skills course.
-- **Q8:** No, it's on Wednesday, November 18, from 1:00 to 4:00 p.m., not Tuesday.
-- **Q9:** On November 18, there are two courses. In the morning from 9 to 12, there is Customer Service Skills taught by Ms. Grace Lee. In the afternoon from 1 to 4, there is Product Knowledge Training taught by Mr. Daniel Seo.
+- **Q8:** Ms. Grace Lee will teach the Customer Service Skills course.
+- **Q9:** No, it's on Wednesday, November 18, from 1:00 to 4:00 p.m., not Tuesday.
+- **Q10:** On November 18, there are two courses. In the morning from 9 to 12, there is Customer Service Skills taught by Ms. Grace Lee. In the afternoon from 1 to 4, there is Product Knowledge Training taught by Mr. Daniel Seo.
 
 ---
 
@@ -76,15 +96,15 @@
 
 **Note:** Invitation card is required for entry. Photography is allowed during the demonstration.
 
-**Q7.** Where will the product launch event be held?
-**Q8.** The product presentation starts at 3:00 p.m. and lasts for 45 minutes, right?
-**Q9.** Tell me about the schedule after the coffee break.
+**Q8.** Where will the product launch event be held?
+**Q9.** The product presentation starts at 3:00 p.m. and lasts for 45 minutes, right?
+**Q10.** Tell me about the schedule after the coffee break.
 
 **모범 답안 확인**
 
-- **Q7:** It will be held at the Grand Hall, Lotte Hotel, Seoul.
-- **Q8:** Yes, that's correct. It starts at 3:00 p.m. and ends at 3:45 p.m.
-- **Q9:** After the coffee break, from 4:00 to 5:00, there is a product demonstration and experience zone led by 【entity-Ms. Jenny Park¦canonical_name=Jenny Park】. Then from 5:00 to 5:30, 【entity-Mr. Michael Brown¦canonical_name=Michael Brown】 will hold the Q&A and closing session.
+- **Q8:** It will be held **in the Grand Hall at the Lotte Hotel in Seoul**.
+- **Q9:** Yes, that's correct. It starts at 3:00 p.m. and ends at 3:45 p.m.
+- **Q10:** After the coffee break, from 4:00 to 5:00, there is a product demonstration and experience zone led by 【entity-Ms. Jenny Park¦canonical_name=Jenny Park】. Then from 5:00 to 5:30, 【entity-Mr. Michael Brown¦canonical_name=Michael Brown】 will hold the Q&A and closing session.
 
 ---
 
@@ -107,21 +127,21 @@
 
 **Note:** Passport and business cards are required. All meetings are business casual.
 
-**Q7.** When will Mr. James Kim meet with ABC Company?
-**Q8.** The business dinner is scheduled for December 3, isn't it?
-**Q9.** What is the schedule for December 2?
+**Q8.** When will Mr. James Kim meet with ABC Company?
+**Q9.** The business dinner is scheduled for December 3, isn't it?
+**Q10.** What is the schedule for December 2?
 
 **모범 답안 확인**
 
-- **Q7:** He will meet with ABC Company on Wednesday, December 2, from 10:00 a.m. to 12:00 p.m.
-- **Q8:** No, the business dinner is on December 2, from 6:00 to 8:00 p.m., not December 3.
-- **Q9:** On December 2, he has three schedules. From 10 to 12, he has a meeting with ABC Company. From 1 to 3, he will have a factory tour. Finally, from 6 to 8 in the evening, he has a business dinner at Marina Bay Restaurant.
+- **Q8:** He will meet with ABC Company on Wednesday, December 2, from 10:00 a.m. to 12:00 p.m.
+- **Q9:** No, the business dinner is on December 2, from 6:00 to 8:00 p.m., not December 3.
+- **Q10:** On December 2, he has three schedules. From 10 to 12, he has a meeting with ABC Company. From 1 to 3, he will have a factory tour. Finally, from 6 to 8 in the evening, he has a business dinner at Marina Bay Restaurant.
 
 깔끔하게 보기 좋도록 영어 문장과 한국어 발음을 분리해서 정리해 드릴게요!
 
 ---
 
-### Q7
+### Q8
 
 **English:**
 The instructor for the Customer Service Skills course is Ms. Grace Lee.
@@ -131,7 +151,7 @@ The instructor for the Customer Service Skills course is Ms. Grace Lee.
 
 ---
 
-### Q8
+### Q9
 
 **English:**
 No, that's not correct. It will be held on Wednesday, November 18, from 1:00 to 4:00 p.m., not Tuesday.
@@ -141,7 +161,7 @@ No, that's not correct. It will be held on Wednesday, November 18, from 1:00 to 
 
 ---
 
-### Q9
+### Q10
 
 **English:**
 There are two courses on November 18. First, from 9:00 to 12:00, Ms. Grace Lee will teach Customer Service Skills. Then, from 1:00 to 4:00, Mr. Daniel Seo, the Product Manager, will teach Product Knowledge Training.
