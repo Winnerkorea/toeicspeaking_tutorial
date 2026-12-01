@@ -1,4 +1,4 @@
-# 토익스피킹 파트 5 의견 말하기 연습 5문제
+# 토익스피킹 파트 5 의견 말하기 연습 6문제
 
 파트 5는 **11번 문항**입니다. **45초** 동안 준비하고 **60초** 동안 의견을 말합니다. 아래 문제는 시험 형식에 맞춰 만든 연습용입니다. [ETS 공식 시험 구성](https://www.ets.org/toeic/about/speaking-writing.html)
 
@@ -35,6 +35,12 @@
 **If your local library could make one improvement, what change would you recommend? Give reasons or examples to support your recommendation.**
 
 동네 도서관을 한 가지 개선할 수 있다면 어떤 변화를 추천하나요?
+
+### 6. 학생들의 규칙적인 운동
+
+**Do you think students should exercise regularly, even when they are busy with schoolwork? Give reasons or examples to support your opinion.**
+
+학업으로 바쁘더라도 학생들이 규칙적으로 운동해야 한다고 생각하나요?
 
 ## 예시 답변
 
@@ -77,6 +83,24 @@
 > I'd recommend keeping the library open later on weekday evenings. It closes at six, which makes it difficult for people who work during the day to use it. Last month, I got there just before closing and had enough time to pick up a book, but I couldn't sit down and look through the other books I needed. If the library stayed open until eight even one or two evenings a week, people could stop by after work. They'd have time to browse, study, or use the computers without rushing.
 
 **바꿔 말하기** · 열람석 추가나 온라인 예약처럼 개선점 하나를 골라, 누가 어떤 도움을 받을지 설명해 보세요.
+
+### 6. 학생들의 규칙적인 운동
+
+**답변 흐름** · 찬성 → 공부 중 기분 전환 → 친구들과 농구한 경험 → 상쾌한 기분으로 공부에 복귀
+
+> Yes, I think students should exercise regularly, even when they are busy with schoolwork. It gives them a chance to take a break and do something they enjoy. For example, when I was a student, I often played basketball with my friends after school. After spending the day in class, I enjoyed moving around and talking with them. When I went home, I felt refreshed and was ready to do my homework. Students can start with a short walk or a quick game with friends, so exercise can fit into a busy schedule.
+
+**한국어 뜻** · 네, 학업으로 바쁘더라도 학생들은 규칙적으로 운동해야 한다고 생각합니다. 운동은 잠시 쉬면서 좋아하는 활동을 할 기회를 줍니다. 예를 들어 저는 학생 때 방과 후 친구들과 농구를 자주 했습니다. 하루 종일 수업을 듣고 나서 몸을 움직이고 친구들과 이야기하는 것이 즐거웠습니다. 집에 돌아오면 기분이 상쾌해져 숙제를 할 준비가 됐습니다. 학생들은 짧은 산책이나 친구들과의 가벼운 경기부터 시작할 수 있으므로 바쁜 일정에도 운동을 할 수 있습니다.
+
+**활용 표현**
+
+- **exercise regularly** · 규칙적으로 운동하다
+- **be busy with schoolwork** · 학업으로 바쁘다
+- **take a break** · 잠시 쉬다
+- **feel refreshed** · 기분이 상쾌해지다
+- **fit into a busy schedule** · 바쁜 일정에 들어맞다
+
+**바꿔 말하기** · 농구를 산책, 자전거 타기, 배드민턴으로 바꾸고, 운동 전후 자신의 기분이 어땠는지 말해 보세요. 예시의 학창 시절 경험도 자신의 경험에 맞게 바꾸세요.
 
 ## 녹음 확인
 
