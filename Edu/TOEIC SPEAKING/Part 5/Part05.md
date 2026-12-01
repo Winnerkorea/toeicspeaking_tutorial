@@ -86,21 +86,20 @@
 
 ### 6. 학생들의 규칙적인 운동
 
-**답변 흐름** · 찬성 → 공부 중 기분 전환 → 친구들과 농구한 경험 → 상쾌한 기분으로 공부에 복귀
+**답변 흐름** · 찬성 → 건강한 몸과 마음 → 행복 → 스트레스 감소
 
-> Yes, I think students should exercise regularly, even when they are busy with schoolwork. It gives them a chance to take a break and do something they enjoy. For example, when I was a student, I often played basketball with my friends after school. After spending the day in class, I enjoyed moving around and talking with them. When I went home, I felt refreshed and was ready to do my homework. Students can start with a short walk or a quick game with friends, so exercise can fit into a busy schedule.
+> Yes, I think students should exercise regularly. Exercise helps them stay healthy and keeps their bodies and minds strong. It also makes them feel happier and reduces stress. For these reasons, I think exercise is important for students.
 
-**한국어 뜻** · 네, 학업으로 바쁘더라도 학생들은 규칙적으로 운동해야 한다고 생각합니다. 운동은 잠시 쉬면서 좋아하는 활동을 할 기회를 줍니다. 예를 들어 저는 학생 때 방과 후 친구들과 농구를 자주 했습니다. 하루 종일 수업을 듣고 나서 몸을 움직이고 친구들과 이야기하는 것이 즐거웠습니다. 집에 돌아오면 기분이 상쾌해져 숙제를 할 준비가 됐습니다. 학생들은 짧은 산책이나 친구들과의 가벼운 경기부터 시작할 수 있으므로 바쁜 일정에도 운동을 할 수 있습니다.
+**한국어 뜻** · 네, 학생들은 규칙적으로 운동해야 한다고 생각합니다. 운동은 건강을 유지하고 몸과 마음을 튼튼하게 해 줍니다. 또한 더 행복하게 느끼도록 하고 스트레스를 줄여 줍니다. 이러한 이유로 운동은 학생들에게 중요하다고 생각합니다.
 
 **활용 표현**
 
-- **exercise regularly** · 규칙적으로 운동하다
-- **be busy with schoolwork** · 학업으로 바쁘다
-- **take a break** · 잠시 쉬다
-- **feel refreshed** · 기분이 상쾌해지다
-- **fit into a busy schedule** · 바쁜 일정에 들어맞다
+- **stay healthy** · 건강을 유지하다
+- **keep their bodies and minds strong** · 몸과 마음을 튼튼하게 유지하다
+- **feel happier** · 더 행복하게 느끼다
+- **reduce stress** · 스트레스를 줄이다
 
-**바꿔 말하기** · 농구를 산책, 자전거 타기, 배드민턴으로 바꾸고, 운동 전후 자신의 기분이 어땠는지 말해 보세요. 예시의 학창 시절 경험도 자신의 경험에 맞게 바꾸세요.
+**연습** · 건강, 몸과 마음, 행복, 스트레스 순서로 떠올리며 짧은 문장으로 말해 보세요.
 
 ## 녹음 확인
 
